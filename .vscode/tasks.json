@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Render beep 6s animated",
+			"type": "shell",
+			"command": "/Users/rohanramnarain/Documents/slp_video_factory/.venv/bin/python",
+			"args": [
+				"src/build_from_story_animated.py",
+				"--story",
+				"beep_story.txt",
+				"--out",
+				"output/beep_6s.mp4",
+				"--chunk_words",
+				"9999",
+				"--seconds",
+				"6",
+				"--fps",
+				"24"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Render beep 6s animated (characters)",
+			"type": "shell",
+			"command": "/Users/rohanramnarain/Documents/slp_video_factory/.venv/bin/python",
+			"args": [
+				"src/build_from_story_animated.py",
+				"--story",
+				"beep_story.txt",
+				"--out",
+				"output/beep_6s.mp4",
+				"--chunk_words",
+				"9999",
+				"--seconds",
+				"6",
+				"--fps",
+				"24"
+			],
+			"isBackground": false
+		}
+	]
+}
