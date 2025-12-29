@@ -19,3 +19,23 @@ def pad_or_trim(wav_path: Path, target_seconds: float) -> Path:
     ])
     tmp_path.replace(wav_path)
     return wav_path
+
+
+def wav_duration_seconds(wav_path: Path) -> float:
+    """Return WAV duration in seconds using ffprobe."""
+    proc = subprocess.run(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=nw=1:nk=1",
+            str(wav_path),
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return float(proc.stdout.strip())

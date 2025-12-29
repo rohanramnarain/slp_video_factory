@@ -38,6 +38,44 @@
 				"24"
 			],
 			"isBackground": false
+		},
+		{
+			"label": "Render beep 20s animated",
+			"type": "shell",
+			"command": "/Users/rohanramnarain/Documents/slp_video_factory/.venv/bin/python",
+			"args": [
+				"src/build_from_story_animated.py",
+				"--story",
+				"beep_story.txt",
+				"--out",
+				"output/beep_20s.mp4",
+				"--chunk_words",
+				"9999",
+				"--seconds",
+				"20",
+				"--fps",
+				"24"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Render beep full-story ~20s (fit TTS)",
+			"type": "shell",
+			"command": "/Users/rohanramnarain/Documents/slp_video_factory/.venv/bin/python",
+			"args": [
+				"src/build_from_story_animated.py",
+				"--story",
+				"beep_story.txt",
+				"--out",
+				"output/beep_20s_fullstory.mp4",
+				"--chunk_words",
+				"28",
+				"--target_seconds",
+				"20",
+				"--fps",
+				"24"
+			],
+			"isBackground": false
 		}
 	]
 }
